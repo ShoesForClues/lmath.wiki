@@ -17,6 +17,4 @@ A list of all current object types.
 - [[vector2]]
 - [[vector3]]
 - [[matrix4]]
-- [[rect]]
-- [[udim2]]
 - [[color3]]
